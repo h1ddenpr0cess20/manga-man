@@ -1,0 +1,22 @@
+{
+  "name": "manga-man",
+  "version": "0.1.0",
+  "description": "Manga, Man. A bare-knuckle 3D fighting game drawn as a black-and-white manga, on the Madness Engine.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "madness-engine": "github:h1ddenpr0cess20/madness-engine#9b264722456464aeea5c5b40aa0f144bab06a2b9"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
